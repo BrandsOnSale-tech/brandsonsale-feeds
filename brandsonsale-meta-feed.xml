@@ -6741,7 +6741,7 @@
     <g:mpn>BC-587</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>449 ILS</g:sale_price>
+    <g:sale_price>439 ILS</g:sale_price>
     <g:price>719 ILS</g:price>
     <g:item_group_id>3440436</g:item_group_id>
     <g:shipping>
@@ -32481,11 +32481,10 @@
     <g:mpn>160121</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>485 ILS</g:sale_price>
-    <g:price>490 ILS</g:price>
+    <g:price>485 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
-        <g:price>0.00 ILS</g:price>
+        <g:price>25.00 ILS</g:price>
     </g:shipping>
   </item>
   <item>
@@ -35139,7 +35138,7 @@
     <g:mpn>ND-2507</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>219 ILS</g:sale_price>
+    <g:sale_price>189 ILS</g:sale_price>
     <g:price>320 ILS</g:price>
     <g:item_group_id>6863877</g:item_group_id>
     <g:shipping>
@@ -35906,7 +35905,7 @@
     <g:mpn>AHY-CAR-50</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>949 ILS</g:sale_price>
+    <g:sale_price>839 ILS</g:sale_price>
     <g:price>1700 ILS</g:price>
     <g:item_group_id>6942864</g:item_group_id>
     <g:shipping>
@@ -45921,27 +45920,22 @@
   </item>
   <item>
     <g:id>7627457</g:id>
-    <g:title>מתקן דו מפרקי 37"-70" Lumi LPA63-463</g:title>
-    <g:description>הספקה ישירה בכפוף למלאי היבואן הרשמי | תנועה מלאה: סיבוב והטיה של הטלוויזיה לכל זווית צפייה רצויה | התאמה למגוון מסכים: תומך במסכים בגדלים ""37 עד ""70 | כושר נשיאה: עומד בעומס של עד 35 ק""ג | ניהול כבלים: מסתיר ומארגן את הכבלים מאחורי הטלוויזיה | התקנה קלה: הוראות ברורות וכל החלקים הדרושים להתקנה מהירה |</g:description>
-    <g:link>https://brandsonsale.co.il/items/7627457</g:link>
-    <g:mpn>7627457</g:mpn>
+    <g:title>מתקן דו מפרקי 37"-70" lumi lpa63-463</g:title>
+    <g:description>הספקה ישירה בכפוף למלאי היבואן הרשמי | תנועה מלאה: סיבוב והטיה של הטלוויזיה לכל זווית צפייה רצויה | התאמה למגוון מסכים: תומך במסכים בגדלים "37 עד "70 | כושר נשיאה: עומד בעומס של עד 35 ק"ג | ניהול כבלים: מסתיר ומארגן את הכבלים מאחורי הטלוויזיה | התקנה קלה: הוראות ברורות וכל החלקים הדרושים להתקנה מהירה |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/7627457-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/15941103/original/dfdd77087b9c85babb08458535e60a46.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>ציוד אלקטרוניקה &gt; זרועות למסכים ומתקני תליה</g:product_type>
     <g:brand>Lumi</g:brand>
-    <g:additional_image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/15941104/original/bc5ee6ae6b6a621ebee6206524fd7ab8.jpg, https://d3m9l0v76dty0.cloudfront.net/system/photos/15941105/original/cc16ae55f32dff5f4217c91603f48735.jpg, https://d3m9l0v76dty0.cloudfront.net/system/photos/15941106/original/2e80f805428c56409920202cc831885f.jpg</g:additional_image_link>
-    <g:product_type>ציוד היקפי לגיימינג (ציוד גיימינג)</g:product_type>
-    <g:category>ציוד היקפי לגיימינג (ציוד גיימינג)</g:category>
+    <g:mpn>LPA63-463</g:mpn>
     <g:condition>new</g:condition>
-    <g:availability>out of stock</g:availability>
-    <g:price>115.0 ILS</g:price>
-    <g:sale_price>115.0 ILS</g:sale_price>
-    <g:google_product_category>469</g:google_product_category>
-    <g:custom_label_0>459573,229511,all,453881,383105,178377,383108</g:custom_label_0>
-    <g:custom_label_1></g:custom_label_1>
-    <g:custom_label_2>ציוד היקפי לגיימינג (ציוד גיימינג)</g:custom_label_2>
-    <g:custom_label_3>15f2d525-2456-416a-93af-77e91240e069, 4e87745e-b19d-474b-8139-f67659619a4d</g:custom_label_3>
-    <g:custom_label_4>&amp;#8362;115</g:custom_label_4>
-    <g:custom_label_5>null</g:custom_label_5>
+    <g:adult>false</g:adult>
+    <g:price>79 ILS</g:price>
     <g:item_group_id>7627457</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>7627504</g:id>
@@ -52976,7 +52970,7 @@
     <g:gtin>3362934403058</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1785 ILS</g:price>
+    <g:price>1779 ILS</g:price>
     <g:item_group_id>7971472</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -53179,7 +53173,7 @@
     <g:mpn>BC-731</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>329 ILS</g:price>
+    <g:price>319 ILS</g:price>
     <g:item_group_id>8045366</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -58247,7 +58241,7 @@
     <g:mpn>BCD383D1XC-QW</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>489 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>8714245</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60736,7 +60730,7 @@
     <g:gtin>840006693802</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>399 ILS</g:price>
+    <g:price>945 ILS</g:price>
     <g:item_group_id>8850212</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -63980,7 +63974,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | מסך 10.1 אינץ' HD+ עם הגנה על העיניים (תקן TÜV SÜD) להפחתת אור כחול | סוללה עוצמתית 8000mAh המספקת שעות ארוכות של שימוש ללא הפסקה | כיסוי מגן אנטיבקטריאלי ועמיד בפני נפילות, לעמידות מוגברת ושקט נפשי להורים | זיכרון 16GB RAM (4GB פיזי + 12GB וירטואלי) ואחסון 64GB הניתן להרחבה עד 1TB | אפליקציות חינוכיות מובנות ותכונת טיימר מתקדמת לבקרת הורים ושליטה על זמן מסך |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/8916298-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/20582747/original/4a31255c420e78da141822f33524aee8.jpeg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>מחשבים וסלולר &gt; טאבלטים ומחשבי לוח</g:product_type>
     <g:brand>Oukitel</g:brand>
     <g:mpn>99607-870-24</g:mpn>
@@ -64511,7 +64505,7 @@
     <g:mpn>NV-13MAX</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>649 ILS</g:price>
+    <g:price>655 ILS</g:price>
     <g:item_group_id>8938280</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -65273,7 +65267,7 @@
     <g:mpn>99317-000-51</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>129 ILS</g:price>
+    <g:price>159 ILS</g:price>
     <g:item_group_id>8956457</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -66235,7 +66229,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | עיצוב אומנותי ייחודי בהשראת עומק הים וגווני כחול עמוקים | עשוי מפורצלן פרימיום איכותי וחזק במיוחד לעמידות לאורך זמן | מתאים למדיח כלים ולמיקרוגל לנוחות שימוש ותחזוקה מקסימלית | סט של 18 חלקים הכולל צלחות מנה עיקרית, צלחות קינוח וקערות סלט/מרק | מראה יוקרתי ואלגנטי המשדרג כל שולחן, אידיאלי לאירוח ושימוש יומיומי |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9004802-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/20894620/original/40649b5708e8d37ee5a346488d51e1d7.jpeg</g:image_link>
-    <g:availability>out of stock</g:availability>
+    <g:availability>in stock</g:availability>
     <g:product_type>כלי מטבח ואביזרים &gt; כלי הגשה ואירוח</g:product_type>
     <g:brand>Berlinger Haus</g:brand>
     <g:mpn>BH10301</g:mpn>
@@ -72717,7 +72711,7 @@
     <g:gtin>3362934403409</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1779 ILS</g:price>
+    <g:price>1795 ILS</g:price>
     <g:item_group_id>9206432</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -72915,7 +72909,7 @@
     <g:gtin>3362934003296</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2139 ILS</g:price>
+    <g:price>2245 ILS</g:price>
     <g:item_group_id>9209855</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -73152,7 +73146,7 @@
     <g:gtin>3362934003302</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>839 ILS</g:price>
+    <g:price>845 ILS</g:price>
     <g:item_group_id>9215550</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -74478,7 +74472,7 @@
     <g:gtin>718037904313</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>989 ILS</g:price>
+    <g:price>985 ILS</g:price>
     <g:item_group_id>9312020</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -75005,7 +74999,7 @@
     <g:gtin>4960664003761</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>385 ILS</g:price>
+    <g:price>359 ILS</g:price>
     <g:item_group_id>9360103</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -75134,7 +75128,7 @@
     <g:gtin>6955578042782</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>199 ILS</g:price>
+    <g:price>189 ILS</g:price>
     <g:item_group_id>9369364</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -75826,7 +75820,7 @@
     <g:gtin>7290117627792</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>289 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>9414696</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76313,7 +76307,7 @@
     <g:gtin>8887910000465</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>635 ILS</g:price>
+    <g:price>299 ILS</g:price>
     <g:item_group_id>9488370</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76516,7 +76510,7 @@
     <g:gtin>8887910082140</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>569 ILS</g:price>
+    <g:price>549 ILS</g:price>
     <g:item_group_id>9491927</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76535,7 +76529,7 @@
     <g:gtin>8887910082201</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>569 ILS</g:price>
+    <g:price>549 ILS</g:price>
     <g:item_group_id>9491930</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76804,7 +76798,7 @@
     <g:gtin>619659216160</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>585 ILS</g:price>
+    <g:price>1489 ILS</g:price>
     <g:item_group_id>9532107</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -77090,7 +77084,7 @@
     <g:gtin>810116385188</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2189 ILS</g:price>
+    <g:price>2179 ILS</g:price>
     <g:item_group_id>9539537</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -78515,7 +78509,7 @@
     <g:mpn>MC-5320</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1485 ILS</g:price>
+    <g:price>1315 ILS</g:price>
     <g:item_group_id>9548673</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -85310,7 +85304,7 @@
     <g:gtin>619659184384</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>45 ILS</g:price>
+    <g:price>49 ILS</g:price>
     <g:item_group_id>9576497</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86135,7 +86129,7 @@
     <g:gtin>766907039566</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>419 ILS</g:price>
+    <g:price>389 ILS</g:price>
     <g:item_group_id>9576755</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -87458,7 +87452,7 @@
     <g:gtin>6937224131866</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3179 ILS</g:price>
+    <g:price>1979 ILS</g:price>
     <g:item_group_id>9582621</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -87496,7 +87490,7 @@
     <g:gtin>6937224131859</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3979 ILS</g:price>
+    <g:price>2979 ILS</g:price>
     <g:item_group_id>9582627</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -90973,7 +90967,7 @@
     <g:mpn>99999-958-45</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2149 ILS</g:price>
+    <g:price>1825 ILS</g:price>
     <g:item_group_id>9596535</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91005,7 +90999,7 @@
     <g:mpn>99999-958-43</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3349 ILS</g:price>
+    <g:price>2845 ILS</g:price>
     <g:item_group_id>9596538</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91056,7 +91050,7 @@
     <g:gtin>6937224137639</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>4399 ILS</g:price>
+    <g:price>3739 ILS</g:price>
     <g:item_group_id>9596542</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91075,7 +91069,7 @@
     <g:gtin>6937224137615</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3149 ILS</g:price>
+    <g:price>2675 ILS</g:price>
     <g:item_group_id>9596545</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91113,7 +91107,7 @@
     <g:gtin>6937224131774</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1895 ILS</g:price>
+    <g:price>1609 ILS</g:price>
     <g:item_group_id>9596553</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91132,7 +91126,7 @@
     <g:gtin>6937224131729</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2599 ILS</g:price>
+    <g:price>2209 ILS</g:price>
     <g:item_group_id>9596554</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91170,7 +91164,7 @@
     <g:mpn>99999-955-05</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>4795 ILS</g:price>
+    <g:price>4075 ILS</g:price>
     <g:item_group_id>9596557</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91208,7 +91202,7 @@
     <g:gtin>6937224110014</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>15999 ILS</g:price>
+    <g:price>13599 ILS</g:price>
     <g:item_group_id>9596560</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91246,7 +91240,7 @@
     <g:mpn>99999-952-76</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>9249 ILS</g:price>
+    <g:price>7899 ILS</g:price>
     <g:item_group_id>9596562</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91265,7 +91259,7 @@
     <g:mpn>99999-951-66</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3399 ILS</g:price>
+    <g:price>2889 ILS</g:price>
     <g:item_group_id>9596563</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91303,7 +91297,7 @@
     <g:gtin>6941565988294</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1545 ILS</g:price>
+    <g:price>1309 ILS</g:price>
     <g:item_group_id>9596566</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91322,7 +91316,7 @@
     <g:gtin>6941565988362</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>889 ILS</g:price>
+    <g:price>599 ILS</g:price>
     <g:item_group_id>9596567</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91380,7 +91374,7 @@
     <g:gtin>6941565969002</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3999 ILS</g:price>
+    <g:price>3399 ILS</g:price>
     <g:item_group_id>9596572</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -95590,7 +95584,7 @@
     <g:gtin>7290117622223</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>9 ILS</g:price>
+    <g:price>15 ILS</g:price>
     <g:item_group_id>9601524</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -108258,7 +108252,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | פיסול מדויק וריאליסטי ברמת גימור גבוהה הצבוע ביד בתשומת לב מרבית | עשוי מחומרים איכותיים, עמידים ובטוחים לחלוטין לשימוש לילדים | מעודד פיתוח דמיון, יצירתיות ולמידה חווייתית על עולם הזוחלים והטבע | עומד בתקני הבטיחות המחמירים ביותר - הישראלי, האירופאי והאמריקאי | גודל נוח למשחק ולאספנות: 20.5 ס"מ אורך, 5.5 ס"מ רוחב ו-4 ס"מ גובה |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9713026-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/32490015/original/56f4b41499949a16eb4cf1a687e7c979.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>צעצועים ומשחקים &gt; דמויות וחיות צעצוע</g:product_type>
     <g:brand>Mojo</g:brand>
     <g:gtin>9677052838192</g:gtin>
@@ -115033,7 +115027,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | מקרן LED חדשני כולל 4 דיסקיות תמונות מגוונות של סטיץ' וחבריו להעתקה קלה ומהנה | ערכה עשירה הכוללת טושים צבעוניים, מדבקות, יהלומי דקורציה, 16 דפים ודף תפאורה מיוחד | פיתוח מוטוריקה עדינה, קואורדינציית עין-יד, סבלנות ודמיון אצל ילדים | חוויית משחק מתמשכת: גוזרים את הדמויות ומדביקים אותן בתפאורה ליצירת סיפורים חדשים | מוצר איכותי בעיצוב איטלקי מבית Lisciani, עומד בתקני הבטיחות הישראליים והבינלאומיים |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9830407-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33184158/original/1a2dcab0bcaeebfcf405e0cdb27bea3d.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>צעצועים ומשחקים &gt; משחקי יצירה</g:product_type>
     <g:brand>Lisciani</g:brand>
     <g:mpn>113071</g:mpn>
@@ -117582,7 +117576,7 @@
     <g:mpn>6073575</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>199 ILS</g:price>
+    <g:price>229 ILS</g:price>
     <g:item_group_id>9831782</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118811,7 +118805,7 @@
     <g:gtin>681147005143</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>119 ILS</g:price>
+    <g:price>99 ILS</g:price>
     <g:item_group_id>9875288</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -119811,7 +119805,7 @@
     <g:gtin>3362934001650</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>595 ILS</g:price>
+    <g:price>615 ILS</g:price>
     <g:item_group_id>9894399</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>

@@ -15811,7 +15811,7 @@
     <g:item_group_id>5778480</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
-        <g:price>0.00 ILS</g:price>
+        <g:price>25.00 ILS</g:price>
     </g:shipping>
   </item>
   <item>
@@ -40607,7 +40607,7 @@
     <g:description>הספקה ישירה בכפוף למלאי היבואן הרשמי | שני מצבי הפעלה וארבע דרגות חום להתאמה אישית | טרמוסטט לכיוון טמפרטורה קבועה ונוחה | מנגנון הגנה בפני התחממות יתר לבטיחות מירבית | ידית אחיזה לנשיאה נוחה וקלה | עיצוב מודרני המאפשר הצבה בעמידה או בשכיבה |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/7364576-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/15350760/original/85d1813ff9159336dd10019f5369ee16.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>מוצרי חשמל &gt; מוצרי חשמל לחורף</g:product_type>
     <g:brand>Benaton</g:brand>
     <g:mpn>BT-55140</g:mpn>
@@ -56088,7 +56088,7 @@
     <g:item_group_id>8543514</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
-        <g:price>0.00 ILS</g:price>
+        <g:price>25.00 ILS</g:price>
     </g:shipping>
   </item>
   <item>
@@ -67562,7 +67562,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | ציפוי Non-Stick TitanPro עמיד במיוחד לבישול בריא וקל | ידית ארגונומית "Stay Cool" לנוחות ובטיחות מירבית | בסיס Turbo Induction מתאים לכל סוגי הכיריים, כולל אינדוקציה | קל מאוד לניקוי ותחזוקה פשוטה | ידידותי לסביבה ולבריאות – ללא עופרת, קדמיום או PFOA |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9062326-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/21319281/original/2ff3da239b375244f27af83f04ae732f.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>כלי מטבח ואביזרים &gt; מחבתות</g:product_type>
     <g:brand>Berlinger Haus</g:brand>
     <g:mpn>BH-8108</g:mpn>
@@ -67729,16 +67729,22 @@
   </item>
   <item>
     <g:id>9063108</g:id>
-    <g:title>מכונת קפה קפסולות Berlinger Haus BH9949</g:title>
-    <g:description>מכונת קפה קפסולות Berlinger Haus BH9949</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/9063108</g:link>
+    <g:title>מכונת קפה קפסולות berlinger haus bh9949</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | עיצוב קומפקטי וחוסך מקום: מבנה צר ואלגנטי שמתאים באופן מושלם גם למטבחים קטנים או לפינות עבודה עמוסות | חימום מהיר במיוחד: מוכנות להכנת קפה תוך שניות בודדות, לחסכון בזמן יקר בשגרת הבוקר | מיצוי טעם מקצועי: לחץ וטמפרטורה מדויקים להפקת אספרסו עשיר עם קרמה מושלמת מכל קפסולה | קלות בתחזוקה וניקוי: מיכל מים ומגש טפטוף נשלפים בקלות, המבטיחים היגיינה וסביבת עבודה נקייה | פעולה שקטה ויעילה: מנוע איכותי המאפשר הכנת קפה ללא רעשי לוואי חזקים, אידיאלי לבית ולמשרד |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9063108-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/21352860/original/8bf0fd77b569e9cbb2e2854fa27e763a.jpg</g:image_link>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>295.00 ILS</g:price>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מוצרי חשמל &gt; מכונות קפה</g:product_type>
     <g:brand>Berlinger Haus</g:brand>
     <g:mpn>BH9949</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>295 ILS</g:price>
     <g:item_group_id>9063108</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>9063116</g:id>
@@ -71260,7 +71266,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | דיוק מקצועי עד שישה קילוגרם למדידות מושלמות בכל מתכון | עיצוב יוקרתי ואלגנטי בגימור קרם-זהב, המשלב אסתטיקה ופונקציונליות | פונקציות חכמות לנוחות מירבית: איפוס אוטומטי, כיבוי אוטומטי, וחיווי מצב סוללה ועומס יתר | גמישות מירבית עם המרת יחידות שקילה (גרם, אונקיה, מ"ל, פאונד) ופלטפורמה מסתובבת | מוכן לשימוש מיידי – כולל שתי סוללות AAA |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9136479-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/22575924/original/34c6d8304a5c764236e7cd0f9a87b70b.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>מוצרי חשמל &gt; מוצרי חשמל למטבח</g:product_type>
     <g:brand>Berlinger Haus</g:brand>
     <g:mpn>BH9917</g:mpn>
@@ -74137,7 +74143,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | גילוח יבש ורטוב (עם ג'ל או קצף) לנוחות מירבית והתאמה אישית | ראש גילוח גמיש הנע ל-3 כיוונים להתאמה מושלמת לתווי הפנים וגילוח יעיל | 27 להבי ComfortCut עם השחזה עצמית לגילוח קרוב, חלק ועמיד לאורך זמן | זמן עבודה אלחוטי ארוך של 40 דקות לאחר טעינה אחת, לשימוש חופשי מכל מקום | ניקוי קל ומהיר בלחיצת כפתור, בתוספת עיצוב ארגונומי לאחיזה נוחה ובטוחה |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9288904-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/29261590/original/1623c35aaf4e04adc0538dd49fdbf4aa.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>טיפוח לגבר &gt; philips</g:product_type>
     <g:brand>Philips</g:brand>
     <g:gtin>8710103912033</g:gtin>
@@ -121631,7 +121637,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | ציפוי titanPro עוצמתי בעל 3 שכבות המונע הידבקות ומאפשר בישול בריא עם מעט שמן | עשויות מאלומיניום מחושל לפיזור חום מהיר, אחיד וחיסכון משמעותי באנרגיה | תחתית אינדוקציה טורבו המתאימה לכל סוגי הכיריים: אינדוקציה, גז, חשמל וקרמי | ידיות ארגונומיות מגע רך (Soft-Touch) שלא מתחממות לביטחון ונוחות מרבית | ירוק וידידותי לסביבה: ללא PFOA, עופרת או קדמיום לבריאות המשפחה |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9969360</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33838273/original/869d14d286cc2f75340d83dd5e582051.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>כלי מטבח ואביזרים &gt; מחבתות</g:product_type>
     <g:brand>Berlinger Haus</g:brand>
     <g:mpn>BH8138A</g:mpn>
@@ -121649,7 +121655,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | מוצר 3 ב-1: שולחן פיקניק המשלב לוחות מובנים לשחמט, דמקה ושש-בש | ערכת כלי משחק מלאה כלולה במארז למשחק מיידי בשטח | מתקפל בקלות לצורת מזוודה קלה עם ידית נשיאה נוחה | מסגרת מתכת חזקה ורגליים מתקפלות ליציבות מרבית | מתאים במיוחד לפיקניק, טיולים, חוף הים, קמפינג ואירוח בחצר |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9969534</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33838800/original/3e7dbc98890fc3905873d2c74a53ff6b.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>טיולים ופנאי &gt; קמפינג וחוף הים</g:product_type>
     <g:brand>Benaton</g:brand>
     <g:mpn>NY-31668/9</g:mpn>
@@ -121667,7 +121673,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | ניידות מלאה וטעינה בכבל Type-C לשימוש בכל מקום ללא צורך בשקע חשמל | מנוע עוצמתי 18,000 סל"ד ו-6 להבי נירוסטה SUS304 לטחינה מהירה ואיכותית | קיבולת אישית של 300 מ"ל – מכינים ושותים ישירות מאותה הכוס | משקל קל במיוחד של 325 גרם בלבד כולל רצועת נשיאה נוחה במכסה | תפעול פשוט ונוח בלחיצת כפתור אחת המתאים לכל גיל |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9969637</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33838970/original/6022848090969cb445e34fa5b98540a8.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>מוצרי חשמל &gt; מוצרי חשמל למטבח</g:product_type>
     <g:brand>Neovix</g:brand>
     <g:mpn>NV-1700BL</g:mpn>
@@ -121685,7 +121691,7 @@
     <g:description>משווק מורשה של היבואן הרשמי | טעינה ניידת וקלות תפעול: נטען באמצעות כבל USB Type-C ופועל בלחיצת כפתור אחת ללא צורך בשקע חשמל בזמן השימוש | מערכת להבים עוצמתית: 6 להבי נירוסטה איכותיים SUS304 לטחינה יסודית ומהירה של פירות וירקות | מנוע חזק ומהיר: מנוע 40W המגיע למהירות של 18,000 סל"ד לקבלת מרקם שייק חלק ואחיד בשניות | עיצוב קומפקטי ונייד: משקל קל של 325 גרם בלבד, קיבולת 300 מ"ל ורצועת נשיאה נוחה לכל מקום | נוחות מירבית: מכינים ושותים ישירות מאותה הכוס – פתרון מושלם לחדר כושר, עבודה וטיולים |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/9969701</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33839038/original/0403d2b80e55ac11e7326549693bbee6.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>מוצרי חשמל &gt; מוצרי חשמל למטבח</g:product_type>
     <g:brand>Neovix</g:brand>
     <g:mpn>NV-1700NV</g:mpn>
@@ -121695,6 +121701,194 @@
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>0.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970746</g:id>
+    <g:title>מסגרת שולחן עמידה ישיבה חשמלי בצבע שחור lumi m14-23r</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | מערכת מנוע כפול עוצמתית לתנועה חלקה, שקטה ויציבה | טווח כוונון גובה רחב מ-60 עד 125 ס"מ עם עמודים בעלי 3 דרגות | לוח בקרה מתקדם כולל זיכרון ל-3 גבהים ותזכורת לשינוי תנוחה | מנגנון בטיחות חכם למניעת התנגשויות בזיהוי עצמים במסלול התנועה | רוחב מסגרת מתכוונן מ-110 עד 165 ס"מ המתאים למגוון רחב של משטחים |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970746-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842161/original/d2d4404313b2e2d7264b7caeaa6a76e7.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>ריהוט משרדי &gt; שולחנות משרדיים</g:product_type>
+    <g:brand>Lumi</g:brand>
+    <g:gtin>7290123242392</g:gtin>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>1075 ILS</g:price>
+    <g:item_group_id>9970746</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970748</g:id>
+    <g:title>כירת בישול קרמית benaton bt-4018 1400w</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | הספק עוצמתי של 1400W לחימום מהיר ויעיל במיוחד | משטח קרמי איכותי בקוטר 180 מ"מ לפיזור חום אחיד ומדויק | כפתור ויסות טמפרטורה מעניק שליטה מלאה לכל סוגי הבישול | מבנה מתכתי עמיד ורגליות סיליקון למניעת החלקה ובטיחות מרבית | עיצוב קומפקטי וקל לניקוי – מתאים לבית, למשרד, לסטודנטים ולטיולים |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970748-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842164/original/2c0bee7cab486d6c0a5d5bf6bc3daca1.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מוצרי חשמל &gt; כיריים</g:product_type>
+    <g:brand>Benaton</g:brand>
+    <g:mpn>BT-4018</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>109 ILS</g:price>
+    <g:item_group_id>9970748</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970749</g:id>
+    <g:title>סט 2 כלי בישול איכותיים berlinger haus black rose bh8282</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | סט כולל מחבת 24 ס"מ (1.7 ליטר) וסיר עמוק 24 ס"מ (4.1 ליטר) עם מכסה מסננת ייעודי | ציפוי טיטניום Grey Titan חזק ועמיד בפני שריטות לבישול בריא ללא הדבקה | בסיס Turbo Induction חסכוני באנרגיה המתאים לכל סוגי הכיריים כולל אינדוקציה | מבנה אלומיניום יצוק עבה (Forged) לפיזור חום אחיד ושמירה על טמפרטורה יציבה | ידידותי לסביבות ולבריאות – 100% ללא PFOA, עופרת או קדמיום, עם ידיות Soft-Touch נעימות למגע |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970749-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842166/original/c078cb2c71d3e52fadc3517bdeb92ccc.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>כלי מטבח ואביזרים &gt; מחבתות</g:product_type>
+    <g:brand>Berlinger Haus</g:brand>
+    <g:mpn>BH8282</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>225 ILS</g:price>
+    <g:item_group_id>9970749</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970750</g:id>
+    <g:title>טוסטר לחיצה 4 פרוסות neovix nv-9060</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | הספק עוצמתי של 2200W לחימום מהיר וצלייה אחידה וקריספית | משטח צלייה רחב המתאים להכנת 4 פרוסות או כריכים גדולים בו-זמנית | בקרת טמפרטורה מתכווננת לשליטה מלאה בדרגת החום לפי סוג המזון | פלטות צלייה בציפוי Non-Stick איכותי למניעת הידבקות וניקוי קל ומהיר | ידית מבודדת חום ונוריות חיווי להפעלה ולחימום לבטיחות ונוחות מרבית |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970750-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842167/original/2ae324fb7495b7366dd107241595d49d.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מוצרי חשמל &gt; מוצרי חשמל למטבח</g:product_type>
+    <g:brand>Neovix</g:brand>
+    <g:mpn>NV-9060</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>249 ILS</g:price>
+    <g:item_group_id>9970750</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970751</g:id>
+    <g:title>קומקום נירוסטה מעוצב בצבע שחור benaton bt-8640b 2.3l</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | נפח גדול של 2.3 ליטר המתאים לשימוש משפחתי ומשרדי | גוף נירוסטה איכותי 201 משולב אלמנטים מעוצבים בשחור | גוף חימום נסתר בהספק 1500W להרתחה מהירה וקלה לניקוי | מנגנוני בטיחות מתקדמים: כיבוי אוטומטי והגנה מניעת הפעלה ללא מים | בסיס אלחוטי מסתובב 360 מעלות לשימוש נוח וקל |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970751</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842171/original/4c6e680fa3a43ec52d2904992ac3522e.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מוצרי חשמל &gt; מוצרי חשמל למטבח</g:product_type>
+    <g:brand>Benaton</g:brand>
+    <g:mpn>BT-8640B</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>99 ILS</g:price>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970752</g:id>
+    <g:title>קומקום נירוסטה מעוצב בצבע לבן benaton bt-8640w 2.3l</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | נפח מוגדל של 2.3 ליטר המתאים במיוחד למשפחות גדולות ולמשרדים | גוף חימום נסתר מנירוסטה 201 איכותית לניקוי קל ולשמירה על ההיגיינה | מערכת בטיחות כפולה כוללת כיבוי אוטומטי והגנה מנזק בהפעלה ללא מים | בסיס אלחוטי מסתובב 360 מעלות לנוחות שימוש מלאה מימין ומשמאל | עיצוב אלגנטי בצבע לבן בשילוב אלמנטים שחורים ונורית חיווי LED |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970752</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842172/original/029fbcee6fed489a63c8406e9d97f84b.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מוצרי חשמל &gt; מוצרי חשמל למטבח</g:product_type>
+    <g:brand>Benaton</g:brand>
+    <g:mpn>BT-8640W</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>99 ILS</g:price>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970754</g:id>
+    <g:title>קומקום חשמלי זכוכית benaton bt-8045</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | חימום עוצמתי ומהיר בהספק של 1500 וואט להרתחה מהירה | קיבולת רחבה של 1.8 ליטר המתאימה לשימוש משפחתי ולאירוח | עיצוב זכוכית שקופה ומודרנית עם תאורת LED מרהיבה בעת הרתיחה | מנגנון כיבוי אוטומטי לבטיחות מרבית ומניעת התייבשות | בסיס מסתובב 360 מעלות לנוחות תפעול מרבית מכל זווית |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970754-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842177/original/3b2e6c461e7350d4e8b183e31354f3ff.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מוצרי חשמל &gt; מוצרי חשמל למטבח</g:product_type>
+    <g:brand>Benaton</g:brand>
+    <g:mpn>BT-8045</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>75 ILS</g:price>
+    <g:item_group_id>9970754</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970756</g:id>
+    <g:title>כירת בישול קרמית כפולה benaton bt-4019 2400w</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | עוצמה כוללת חזקה במיוחד של 2400W לחימום מהיר ובישול יעיל | משטחי חימום קרמיים איכותיים המבטיחים פיזור חום אחיד לכל סוגי הסירים | כפתורי שליטה נפרדים ועצמאיים לכל פלטת חימום להתאמת טמפרטורה מדויקת | גוף מתכתי עמיד ואיכותי בצירוף רגליות נגד החלקה ליציבות ובטיחות מרבית | משטח חלק וקל לניקוי המאפשר תחזוקה מהירה ושמירה על מראה חדש |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970756-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842181/original/e24b46620c142dbee03d5e66ae324c05.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מוצרי חשמל &gt; כיריים</g:product_type>
+    <g:brand>Benaton</g:brand>
+    <g:mpn>BT-4019</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>165 ILS</g:price>
+    <g:item_group_id>9970756</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970758</g:id>
+    <g:title>סט 3 מזוודות יוקרתיות טופ מט swiss hufesen sf5004</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | סט מלא של 3 מזוודות בגדלים 20, 24 ו-28 אינץ' לכל סוגי הנסיעות והחופשות | עיצוב יוקרתי ומודרני בגימור טופ מט עם נגיעות רוז-גולד מרהיבות | עמידות מקסימלית בזכות חומר קשיח וגמיש ומגני פינות מחוזקים לספיגת זעזועים | תנועה חלקה ושקטה מכל זווית בעזרת מערכת גלגלי 360 מעלות כפולים וידית טלסקופית מתכווננת | בטיחות ונוחות ללא פשרות עם מנעול קומבינציה מובנה, רוכסנים איכותיים וידית נשיאה מרופדת |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970758-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842183/original/681d2b05f98510957aa8e5e5e733ceb5.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>טיולים ופנאי &gt; תיקים ומזוודות</g:product_type>
+    <g:brand>Swiss Hufesen</g:brand>
+    <g:mpn>SF5004</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>445 ILS</g:price>
+    <g:item_group_id>9970758</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
+  </item>
+  <item>
+    <g:id>9970761</g:id>
+    <g:title>סט 3 מזוודות יוקרתיות swiss hufesen black sf5</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | סט 3 מזוודות בגדלים 20, 24 ו-28 אינץ' המתאים לכל סוגי הנסיעות והחופשות | גוף עמיד וגמיש בפני פגיעות עם מגני פינות מחוזקים להגנה מרבית | גלגלי 360 מעלות כפולים ושקטים לניידות חלקות ונוחה בכל כיוון | מנעול קוד מובנה וידית טלסקופית מתכווננת ל-3 גבהים לביטחון ונוחות מרבית | עיצוב שחור מודרני ואלגנטי בשילוב נגיעות זהב רוז יוקרתי |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9970761-669812</g:link>
+    <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33842193/original/0a20ca7a4eb340a273434393b24335ed.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>טיולים ופנאי &gt; תיקים ומזוודות</g:product_type>
+    <g:brand>Swiss Hufesen</g:brand>
+    <g:mpn>SF5001</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>445 ILS</g:price>
+    <g:item_group_id>9970761</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
     </g:shipping>
   </item>
 </channel>

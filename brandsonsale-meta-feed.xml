@@ -7330,27 +7330,22 @@
   </item>
   <item>
     <g:id>3741991</g:id>
-    <g:title>משקל דיגיטלי Tanita BC-401</g:title>
-    <g:description>משווק מורשה של היבואן הרשמי | משקל דיגיטלי מקצועי בעל חיבור Bluetooth | שימוש בטכנולוגיה Bia Dual Frequency לדיוק מירבי | חיבור לאפליקציית My Tanita | מציג 11 מדדי גוף שונים | לחצני מגע | מגיע בצבע לבן או שחור | יכולת שקילה עד 150 ק""ג |</g:description>
-    <g:link>https://brandsonsale.co.il/items/3741991</g:link>
-    <g:mpn>3741991</g:mpn>
+    <g:title>משקל דיגיטלי tanita bc-401</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | משקל דיגיטלי מקצועי בעל חיבור Bluetooth | שימוש בטכנולוגיה BIA Dual Frequency לדיוק מירבי | חיבור לאפליקציית My Tanita | מציג 11 מדדי גוף שונים | לחצני מגע | מגיע בצבע לבן או שחור | יכולת שקילה עד 150 ק"ג |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/3741991-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/6598070/original/aa78ff1479a32fc978130ad97cc0da83.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>אורח חיים בריא &gt; משקלי אדם</g:product_type>
     <g:brand>Tanita</g:brand>
-    <g:additional_image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/6598072/original/e95af681eadbfa19e4255ae3059d99bd.jpg, https://d3m9l0v76dty0.cloudfront.net/system/photos/6598071/original/e1b567e750717967412885b4792bf2a9.jpg, https://d3m9l0v76dty0.cloudfront.net/system/photos/6604743/original/83c14e01590fd2ea5171f785746968b9.pdf</g:additional_image_link>
-    <g:product_type>All Products</g:product_type>
-    <g:category>All Products</g:category>
+    <g:mpn>BC-401</g:mpn>
     <g:condition>new</g:condition>
-    <g:availability>out of stock</g:availability>
-    <g:price>749.0 ILS</g:price>
-    <g:sale_price>429.0 ILS</g:sale_price>
-    <g:google_product_category>469</g:google_product_category>
-    <g:custom_label_0>highestRevenueProducts,magnetProducts,178343,178342,all</g:custom_label_0>
-    <g:custom_label_1></g:custom_label_1>
-    <g:custom_label_2>All Products</g:custom_label_2>
-    <g:custom_label_3>15f2d525-2456-416a-93af-77e91240e069, 4e87745e-b19d-474b-8139-f67659619a4d</g:custom_label_3>
-    <g:custom_label_4>&amp;#8362;429</g:custom_label_4>
-    <g:custom_label_5>null</g:custom_label_5>
+    <g:adult>false</g:adult>
+    <g:price>379 ILS</g:price>
     <g:item_group_id>3741991</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>3885882</g:id>
@@ -8730,7 +8725,7 @@
     <g:mpn>veritysense</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>389 ILS</g:price>
+    <g:price>509 ILS</g:price>
     <g:item_group_id>4023811</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -16781,7 +16776,7 @@
     <g:mpn>BT-4401</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>135 ILS</g:sale_price>
+    <g:sale_price>105 ILS</g:sale_price>
     <g:price>200 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
@@ -22538,7 +22533,7 @@
     <g:mpn>XD6000</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>34935 ILS</g:sale_price>
+    <g:sale_price>39289 ILS</g:sale_price>
     <g:price>42000 ILS</g:price>
     <g:item_group_id>5985239</g:item_group_id>
     <g:shipping>
@@ -22622,7 +22617,7 @@
     <g:mpn>BH-1946</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>119 ILS</g:sale_price>
+    <g:sale_price>129 ILS</g:sale_price>
     <g:price>200 ILS</g:price>
     <g:item_group_id>5985583</g:item_group_id>
     <g:shipping>
@@ -24360,7 +24355,7 @@
     <g:mpn>30212-002-15</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>699 ILS</g:sale_price>
+    <g:sale_price>709 ILS</g:sale_price>
     <g:price>1300 ILS</g:price>
     <g:item_group_id>6053232</g:item_group_id>
     <g:shipping>
@@ -24380,7 +24375,7 @@
     <g:gtin>725882060484</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>979 ILS</g:sale_price>
+    <g:sale_price>1009 ILS</g:sale_price>
     <g:price>1550 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
@@ -25465,7 +25460,7 @@
     <g:mpn>6175926</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>5485 ILS</g:sale_price>
+    <g:sale_price>5939 ILS</g:sale_price>
     <g:price>11000 ILS</g:price>
     <g:item_group_id>6175926</g:item_group_id>
     <g:shipping>
@@ -33217,7 +33212,7 @@
     <g:mpn>FlexDesk 640</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>585 ILS</g:sale_price>
+    <g:sale_price>685 ILS</g:sale_price>
     <g:price>990 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
@@ -33640,7 +33635,7 @@
     <g:mpn>80803-001-03</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>2289 ILS</g:sale_price>
+    <g:sale_price>2369 ILS</g:sale_price>
     <g:price>3900 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
@@ -34193,7 +34188,7 @@
     <g:mpn>BT-8035</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>149 ILS</g:sale_price>
+    <g:sale_price>139 ILS</g:sale_price>
     <g:price>250 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
@@ -35712,27 +35707,23 @@
   </item>
   <item>
     <g:id>6896493</g:id>
-    <g:title>משקל דיגיטלי ביתי Tanita HD-380</g:title>
-    <g:description>הספקה ישירה בכפוף למלאי היבואן הרשמי | עיצוב אלגנטי ודק שמתאים לכל חדר אמבטיה | קלות שימוש בזכות טכנולוגיית Tap-On להפעלה מהירה | מסך Lcd ברור וגדול לקריאה נוחה של התוצאות | אמינות יפנית מובטחת עם אחריות לשלוש שנים | פונקציונליות ישירה ופשוטה לשימוש למדידה מדויקת וקלה |</g:description>
-    <g:link>https://brandsonsale.co.il/items/6896493</g:link>
-    <g:mpn>6896493</g:mpn>
+    <g:title>משקל דיגיטלי ביתי tanita hd-380</g:title>
+    <g:description>הספקה ישירה בכפוף למלאי היבואן הרשמי | עיצוב אלגנטי ודק שמתאים לכל חדר אמבטיה | קלות שימוש בזכות טכנולוגיית Tap-on להפעלה מהירה | מסך LCD ברור וגדול לקריאה נוחה של התוצאות | אמינות יפנית מובטחת עם אחריות לשלוש שנים | פונקציונליות ישירה ופשוטה לשימוש למדידה מדויקת וקלה |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/6896493-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/14461988/original/a467e976c6bb67137a90930cf8921835.jpg</g:image_link>
+    <g:availability>in stock</g:availability>
+    <g:product_type>אורח חיים בריא &gt; משקלי אדם</g:product_type>
     <g:brand>Tanita</g:brand>
-    <g:additional_image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/14461989/original/e4474afde148a41ed3d83d3bc7fd72f4.jpg</g:additional_image_link>
-    <g:product_type>אורח חיים בריא</g:product_type>
-    <g:category>אורח חיים בריא</g:category>
+    <g:mpn>HD-380</g:mpn>
     <g:condition>new</g:condition>
-    <g:availability>out of stock</g:availability>
-    <g:price>200.0 ILS</g:price>
-    <g:sale_price>179.0 ILS</g:sale_price>
-    <g:google_product_category>469</g:google_product_category>
-    <g:custom_label_0>178343,178342,all,onSaleProducts,potentialTopCollection</g:custom_label_0>
-    <g:custom_label_1></g:custom_label_1>
-    <g:custom_label_2>אורח חיים בריא</g:custom_label_2>
-    <g:custom_label_3>15f2d525-2456-416a-93af-77e91240e069, 4e87745e-b19d-474b-8139-f67659619a4d</g:custom_label_3>
-    <g:custom_label_4>&amp;#8362;179</g:custom_label_4>
-    <g:custom_label_5>null</g:custom_label_5>
+    <g:adult>false</g:adult>
+    <g:sale_price>179 ILS</g:sale_price>
+    <g:price>200 ILS</g:price>
     <g:item_group_id>6896493</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>25.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>6896502</g:id>
@@ -37647,7 +37638,7 @@
     <g:gtin>190074000959</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>2789 ILS</g:sale_price>
+    <g:sale_price>3799 ILS</g:sale_price>
     <g:price>7600 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
@@ -41159,7 +41150,7 @@
     <g:mpn>80803-001-04</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>2989 ILS</g:sale_price>
+    <g:sale_price>4185 ILS</g:sale_price>
     <g:price>4400 ILS</g:price>
     <g:item_group_id>7401998</g:item_group_id>
     <g:shipping>
@@ -41198,7 +41189,7 @@
     <g:mpn>80803-001-06</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:sale_price>5189 ILS</g:sale_price>
+    <g:sale_price>5289 ILS</g:sale_price>
     <g:price>8430 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
@@ -41217,7 +41208,7 @@
     <g:mpn>80803-001-07</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>8089 ILS</g:price>
+    <g:price>8889 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>
@@ -42166,7 +42157,7 @@
     <g:mpn>M-CA062</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2395 ILS</g:price>
+    <g:price>2795 ILS</g:price>
     <g:item_group_id>7440491</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -45645,7 +45636,7 @@
     <g:mpn>vantagem3</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1339 ILS</g:price>
+    <g:price>1369 ILS</g:price>
     <g:item_group_id>7616274</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -46934,7 +46925,7 @@
     <g:description>הספקה ישירה בכפוף למלאי היבואן הרשמי | המצלמה מגיעה ללא כרטיס זיכרון באריזה | איכות וידאו: וידאו 5.3K60 עם HDR לצילומים חדים ועשירים בפרטים | מייצב וידאו: HyperSmooth 6.0 לצילומים חלקים ויציבים גם בתנאים קשים | גמישות: אפשרויות התקנה מגוונות עם מתאם התקנה מגנטי | חיי סוללה: סוללת Enduro עם הספק 1900mAh לזמני צילום ארוכים | תמיכה בעדשות HB: תאימות לעדשות HB עם זיהוי אוטומטי |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/7685762-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/16051378/original/34f79f9a97ddf575a7f1da1ec6436f2d.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>ציוד אלקטרוניקה &gt; מצלמות אקסטרים</g:product_type>
     <g:brand>GoPro</g:brand>
     <g:mpn>CHDHX-131-RW</g:mpn>
@@ -47856,7 +47847,7 @@
     <g:mpn>MCM1000</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1145 ILS</g:price>
+    <g:price>1245 ILS</g:price>
     <g:item_group_id>7711200</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -47875,7 +47866,7 @@
     <g:mpn>OpenAir</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>4185 ILS</g:price>
+    <g:price>4479 ILS</g:price>
     <g:item_group_id>7711490</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -48897,7 +48888,7 @@
     <g:mpn>LPS01-KP01</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>49 ILS</g:price>
+    <g:price>59 ILS</g:price>
     <g:item_group_id>7765029</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -52071,7 +52062,7 @@
     <g:mpn>PA-25C330</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>589 ILS</g:price>
+    <g:price>789 ILS</g:price>
     <g:item_group_id>7935478</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -52090,7 +52081,7 @@
     <g:mpn>BT-23VAP</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>799 ILS</g:price>
+    <g:price>1089 ILS</g:price>
     <g:item_group_id>7936130</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -52401,7 +52392,7 @@
     <g:mpn>XZ6</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>14935 ILS</g:price>
+    <g:price>17935 ILS</g:price>
     <g:item_group_id>7944670</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -56034,7 +56025,7 @@
     <g:mpn>FHT75</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>169 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>
@@ -57432,7 +57423,7 @@
     <g:mpn>EK6233</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>209 ILS</g:price>
+    <g:price>489 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>
@@ -57463,7 +57454,7 @@
     <g:mpn>EK6221</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>329 ILS</g:price>
+    <g:price>349 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>
@@ -57811,7 +57802,7 @@
     <g:gtin>725882069647</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>589 ILS</g:price>
+    <g:price>769 ILS</g:price>
     <g:item_group_id>8687508</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -58980,7 +58971,7 @@
     <g:mpn>8818719</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1669 ILS</g:price>
+    <g:price>1609 ILS</g:price>
     <g:item_group_id>8818719</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -59017,7 +59008,7 @@
     <g:mpn>PureSEL</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>99 ILS</g:price>
+    <g:price>139 ILS</g:price>
     <g:item_group_id>8827385</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -59216,29 +59207,41 @@
   </item>
   <item>
     <g:id>8829292</g:id>
-    <g:title>ג'ויסטיק לרחפני HOVERAir X1 PRO/PROMAX – JoyStick(A+B)</g:title>
-    <g:description>ג'ויסטיק לרחפני HOVERAir X1 PRO/PROMAX – JoyStick(A+B)</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/8829292</g:link>
+    <g:title>ג'ויסטיק לרחפני hoverair x1 pro/promax – joystick(a+b)</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | שליטה מדויקת וגמישה ביד אחת או בשתי ידיים | הארכת חיי סוללת ה-Beacon מ-120 ל-180 דקות | טווח שידור וידאו מורחב של עד 1 קילומטר | משוב רטט (Haptic Feedback) לחוויה אימרסיבית ובטוחה | שליטה מדויקת בגימבל ובצילום באמצעות ג'ויסטיקים וגלגלת ייעודית |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/8829292-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/20149172/original/20fcbe35b24e7c3067e1e4295c1a2008.jpg</g:image_link>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>469.00 ILS</g:price>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מתנות וגאדג'טים &gt; רחפנים</g:product_type>
     <g:brand>HOVERAir</g:brand>
     <g:mpn>202010H</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>469 ILS</g:price>
     <g:item_group_id>8829292</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>0.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>8829304</g:id>
-    <g:title>חבילת שליטה חכמה לרחפני HOVERAir X1 PRO/PROMAX Beacon &amp; Joystick Bundle</g:title>
-    <g:description>חבילת שליטה חכמה לרחפני HOVERAir X1 PRO/PROMAX Beacon &amp; Joystick Bundle</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/8829304</g:link>
+    <g:title>חבילת שליטה חכמה לרחפני hoverair x1 pro/promax beacon &amp; joystick bundle</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | שליטה מדויקת ונוחה ברחפן, עם אפשרויות תפעול ביד אחת או בשתי ידיים | טווח שידור מרשים של עד קילומטר אחד עם תצוגה חיה בזמן אמת על מסך OLED בגודל 1.78 אינץ' | טכנולוגיית HoverLink™ למעקב מדויק במיוחד, כפתור RTH וחזרה אוטומטית לנקודת ההמראה | יכולות מתקדמות ליצירת תוכן: שליטה קולית, הקלטת סאונד, שליטה בגימבל, וקליפ מגנטי לוולוגינג | עיצוב מודולרי תלת-מצבי (Tri-State) מוגן פטנט, משוב רטט והארכת זמן סוללת ה-Beacon ל-180 דקות |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/8829304-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/20149224/original/5ee9cfeeb4344f746eda15149ab7b27a.jpg</g:image_link>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>939.00 ILS</g:price>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מתנות וגאדג'טים &gt; רחפנים</g:product_type>
     <g:brand>HOVERAir</g:brand>
     <g:mpn>202011H</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>939 ILS</g:price>
     <g:item_group_id>8829304</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>0.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>8829323</g:id>
@@ -59299,16 +59302,22 @@
   </item>
   <item>
     <g:id>8829395</g:id>
-    <g:title>מסנני ND לרחפני HOVERAir X1 PRO/PROMAX</g:title>
-    <g:description>מסנני ND לרחפני HOVERAir X1 PRO/PROMAX</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/8829395</g:link>
+    <g:title>מסנני nd לרחפני hoverair x1 pro/promax</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | שליטה מלאה בתאורה: סט מקיף של פילטרים ND8, ND16, ND32, ND64 | אפקט קולנועי מקצועי: מאפשר מהירות תריס איטית לטשטוש תנועה חלק | צילום איכותי בכל תנאי אור: מצוין לצילום בתאורה חזקה ובשעות היום | הגנה ואחסון נוח: מגיע עם מארז מגן ייעודי | תאימות מושלמת: מיועד במיוחד לרחפני HOVERAir X1 PRO/PROMAX |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/8829395-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/20149537/original/6e57b71cbbb3ca4ef195e7b9fc8ff5e7.jpg</g:image_link>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>299.00 ILS</g:price>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מתנות וגאדג'טים &gt; רחפנים</g:product_type>
     <g:brand>HOVERAir</g:brand>
     <g:mpn>202013H</g:mpn>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>299 ILS</g:price>
     <g:item_group_id>8829395</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>0.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>8829435</g:id>
@@ -59513,7 +59522,7 @@
     <g:mpn>BlackShark V2 HyperSpeed</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>289 ILS</g:price>
+    <g:price>299 ILS</g:price>
     <g:item_group_id>8836711</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60288,7 +60297,7 @@
     <g:gtin>8886419371809</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>269 ILS</g:price>
+    <g:price>479 ILS</g:price>
     <g:item_group_id>8849430</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60333,7 +60342,7 @@
     <g:gtin>8887910060834</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>309 ILS</g:price>
+    <g:price>315 ILS</g:price>
     <g:item_group_id>8849706</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60403,7 +60412,7 @@
     <g:gtin>8887910061190</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>705 ILS</g:price>
+    <g:price>915 ILS</g:price>
     <g:item_group_id>8849727</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60441,7 +60450,7 @@
     <g:gtin>8887910061275</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>605 ILS</g:price>
+    <g:price>615 ILS</g:price>
     <g:item_group_id>8849736</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60795,7 +60804,7 @@
     <g:gtin>731855051021</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>599 ILS</g:price>
+    <g:price>619 ILS</g:price>
     <g:item_group_id>8850921</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60903,7 +60912,7 @@
     <g:gtin>840454400298</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>189 ILS</g:price>
+    <g:price>229 ILS</g:price>
     <g:item_group_id>8854956</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -60985,7 +60994,7 @@
     <g:gtin>5099206094789</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>135 ILS</g:price>
+    <g:price>169 ILS</g:price>
     <g:item_group_id>8855678</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -61132,7 +61141,7 @@
     <g:gtin>8886419345732</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>635 ILS</g:price>
+    <g:price>475 ILS</g:price>
     <g:item_group_id>8859692</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -61543,7 +61552,7 @@
     <g:gtin>731855220076</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>485 ILS</g:price>
+    <g:price>489 ILS</g:price>
     <g:item_group_id>8869279</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -61963,7 +61972,7 @@
     <g:gtin>8886419334057</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>299 ILS</g:price>
+    <g:price>389 ILS</g:price>
     <g:item_group_id>8879046</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -61995,7 +62004,7 @@
     <g:gtin>8886419334316</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>175 ILS</g:price>
+    <g:price>265 ILS</g:price>
     <g:item_group_id>8879254</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -62014,7 +62023,7 @@
     <g:gtin>8886419334248</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>175 ILS</g:price>
+    <g:price>265 ILS</g:price>
     <g:item_group_id>8879363</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -62052,7 +62061,7 @@
     <g:gtin>8886419334576</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>209 ILS</g:price>
+    <g:price>319 ILS</g:price>
     <g:item_group_id>8879488</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -62071,7 +62080,7 @@
     <g:gtin>8886419334606</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>399 ILS</g:price>
+    <g:price>619 ILS</g:price>
     <g:item_group_id>8879492</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -63937,7 +63946,7 @@
     <g:mpn>99607-870-16</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>495 ILS</g:price>
+    <g:price>625 ILS</g:price>
     <g:item_group_id>8916277</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -64798,7 +64807,7 @@
     <g:gtin>8887910000380</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>155 ILS</g:price>
+    <g:price>219 ILS</g:price>
     <g:item_group_id>8941765</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -65262,7 +65271,7 @@
     <g:mpn>99317-000-51</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>155 ILS</g:price>
+    <g:price>129 ILS</g:price>
     <g:item_group_id>8956457</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -65472,7 +65481,7 @@
     <g:mpn>MPB10PD45WRC</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>159 ILS</g:price>
+    <g:price>135 ILS</g:price>
     <g:item_group_id>8969288</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -65523,7 +65532,7 @@
     <g:mpn>MQIW610</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>145 ILS</g:price>
+    <g:price>139 ILS</g:price>
     <g:item_group_id>8969464</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -65924,7 +65933,7 @@
     <g:gtin>731855007226</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>475 ILS</g:price>
+    <g:price>455 ILS</g:price>
     <g:item_group_id>8984086</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -66020,7 +66029,7 @@
     <g:gtin>6935117844022</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>695 ILS</g:price>
+    <g:price>639 ILS</g:price>
     <g:item_group_id>8995654</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -66397,16 +66406,22 @@
   </item>
   <item>
     <g:id>9007750</g:id>
-    <g:title>הליכון מתקפל +WalkingPad R3 Hybrid</g:title>
-    <g:description>הליכון מתקפל +WalkingPad R3 Hybrid</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/9007750</g:link>
+    <g:title>הליכון מתקפל +walkingpad r3 hybrid</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | טכנולוגיית קיפול מתקדמת לחיסכון אופטימלי במקום אחסון בבית | בקרת מהירות חכמה FootSense™ המאפשרת שליטה ללא ידיים בתנועת הגוף | פונקציונליות 2 ב-1: מעבר קל בין מצבי הליכה (עד 6 קמ"ש) לריצה קלה (עד 12 קמ"ש) | אזור ריצה מרווח (1200X440 מ"מ) ומסילת יד מתכווננת לנוחות ובטיחות מרבית | חיבור לאפליקציה למעקב אחר נתוני אימון וטכנולוגיית שיכוך זעזועים להפחתת פציעות |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9007750-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/20915108/original/33fc68432f159065b6ce9a28cc36b835.jpeg</g:image_link>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>2879.00 ILS</g:price>
+    <g:availability>in stock</g:availability>
+    <g:product_type>אורח חיים בריא &gt; מכשירי כושר</g:product_type>
     <g:brand>WalkingPad</g:brand>
-    <g:mpn>6977806880508</g:mpn>
+    <g:gtin>6977806880508</g:gtin>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>4599 ILS</g:price>
     <g:item_group_id>9007750</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>0.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>9007762</g:id>
@@ -66429,16 +66444,22 @@
   </item>
   <item>
     <g:id>9007783</g:id>
-    <g:title>הליכון מתקפל WalkingPad K12</g:title>
-    <g:description>הליכון מתקפל WalkingPad K12</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/9007783</g:link>
+    <g:title>הליכון מתקפל walkingpad k12</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | מנגנון קיפול חדשני וקומפקטי במיוחד (עובי 13.9 ס"מ) לאחסון קל וחיסכון במקום | חיישנים אוטומטיים להתאמת מהירות אימון אישית בטווח 0.8-12 קמ"ש | מצב 2 ב-1: הליכה (עד 6 קמ"ש) וריצה (עד 12 קמ"ש) באמצעות ידית מתקפלת | מנוע דיגיטלי עוצמתי ושקט במיוחד (1 כ"ס) עם רצועה משככת זעזועים | בטיחות מוגברת עם מנגנוני עצירה אוטומטית, נעילת ילדים ואפליקציית KS FIT חכמה לניהול אימונים |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9007783-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/20915181/original/da5e2c61e37b8665c3d568f925bb68e2.jpeg</g:image_link>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>1899.00 ILS</g:price>
+    <g:availability>in stock</g:availability>
+    <g:product_type>אורח חיים בריא &gt; מכשירי כושר</g:product_type>
     <g:brand>WalkingPad</g:brand>
-    <g:mpn>6970492714249</g:mpn>
+    <g:gtin>6970492714249</g:gtin>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>2019 ILS</g:price>
     <g:item_group_id>9007783</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>0.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>9011821</g:id>
@@ -67088,7 +67109,7 @@
     <g:gtin>7290117627259</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>665 ILS</g:price>
+    <g:price>695 ILS</g:price>
     <g:item_group_id>9033286</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -68738,7 +68759,7 @@
     <g:gtin>731855033669</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>949 ILS</g:price>
+    <g:price>1379 ILS</g:price>
     <g:item_group_id>9083235</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -68757,7 +68778,7 @@
     <g:gtin>731855023615</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>949 ILS</g:price>
+    <g:price>1379 ILS</g:price>
     <g:item_group_id>9083248</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -68776,7 +68797,7 @@
     <g:gtin>731855210015</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>715 ILS</g:price>
+    <g:price>875 ILS</g:price>
     <g:item_group_id>9083302</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -69887,7 +69908,7 @@
     <g:gtin>7290117621769</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>459 ILS</g:price>
+    <g:price>489 ILS</g:price>
     <g:item_group_id>9116345</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -71264,7 +71285,7 @@
     <g:mpn>BH9917</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>59 ILS</g:price>
+    <g:price>89 ILS</g:price>
     <g:item_group_id>9136479</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -72247,7 +72268,7 @@
     <g:gtin>6935364030896</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1115 ILS</g:price>
+    <g:price>1129 ILS</g:price>
     <g:item_group_id>9181802</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -72412,7 +72433,7 @@
     <g:mpn>TTL06H-610TW</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1029 ILS</g:price>
+    <g:price>1185 ILS</g:price>
     <g:item_group_id>9199824</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -72603,7 +72624,7 @@
     <g:gtin>840454400861</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>769 ILS</g:price>
+    <g:price>799 ILS</g:price>
     <g:item_group_id>9200444</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -73121,7 +73142,7 @@
     <g:gtin>3362934404062</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>539 ILS</g:price>
+    <g:price>495 ILS</g:price>
     <g:item_group_id>9214191</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -73191,7 +73212,7 @@
     <g:gtin>6977726811729</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2695 ILS</g:price>
+    <g:price>3485 ILS</g:price>
     <g:item_group_id>9217129</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -73210,7 +73231,7 @@
     <g:gtin>6977726810364</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2779 ILS</g:price>
+    <g:price>2879 ILS</g:price>
     <g:item_group_id>9217139</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -73325,7 +73346,7 @@
     <g:mpn>99607-870-26</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>595 ILS</g:price>
+    <g:price>655 ILS</g:price>
     <g:item_group_id>9220670</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -74954,7 +74975,7 @@
     <g:mpn>77001-003-02</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>989 ILS</g:price>
+    <g:price>995 ILS</g:price>
     <g:item_group_id>9351432</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -75807,7 +75828,7 @@
     <g:gtin>731855210084</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>455 ILS</g:price>
+    <g:price>595 ILS</g:price>
     <g:item_group_id>9409672</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76370,7 +76391,7 @@
     <g:gtin>8886419379836</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>175 ILS</g:price>
+    <g:price>319 ILS</g:price>
     <g:item_group_id>9489322</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76389,7 +76410,7 @@
     <g:gtin>8887910060421</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>175 ILS</g:price>
+    <g:price>315 ILS</g:price>
     <g:item_group_id>9489337</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76408,7 +76429,7 @@
     <g:gtin>8887910061497</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>175 ILS</g:price>
+    <g:price>179 ILS</g:price>
     <g:item_group_id>9489344</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76497,7 +76518,7 @@
     <g:gtin>8886419334347</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>245 ILS</g:price>
+    <g:price>425 ILS</g:price>
     <g:item_group_id>9491898</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -76516,7 +76537,7 @@
     <g:gtin>8887910082010</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>529 ILS</g:price>
+    <g:price>875 ILS</g:price>
     <g:item_group_id>9491919</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -77033,7 +77054,7 @@
     <g:gtin>619659196622</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>509 ILS</g:price>
+    <g:price>499 ILS</g:price>
     <g:item_group_id>9534575</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -78945,7 +78966,7 @@
     <g:gtin>7290123240022</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>49 ILS</g:price>
+    <g:price>25 ILS</g:price>
     <g:item_group_id>9554194</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -81010,7 +81031,7 @@
     <g:gtin>7290020114822</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>169 ILS</g:price>
+    <g:price>149 ILS</g:price>
     <g:item_group_id>9559976</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -81048,7 +81069,7 @@
     <g:gtin>840006652243</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1089 ILS</g:price>
+    <g:price>1069 ILS</g:price>
     <g:item_group_id>9559981</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -81219,7 +81240,7 @@
     <g:gtin>840006685463</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>759 ILS</g:price>
+    <g:price>749 ILS</g:price>
     <g:item_group_id>9560001</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -81816,7 +81837,7 @@
     <g:gtin>7290016038989</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>95 ILS</g:price>
+    <g:price>79 ILS</g:price>
     <g:item_group_id>9561441</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -82535,7 +82556,7 @@
     <g:gtin>5099206101647</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>529 ILS</g:price>
+    <g:price>499 ILS</g:price>
     <g:item_group_id>9566252</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -82991,7 +83012,7 @@
     <g:gtin>5000394141988</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>15 ILS</g:price>
+    <g:price>19 ILS</g:price>
     <g:item_group_id>9568582</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83010,7 +83031,7 @@
     <g:gtin>5000394141827</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>15 ILS</g:price>
+    <g:price>19 ILS</g:price>
     <g:item_group_id>9568590</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83029,7 +83050,7 @@
     <g:gtin>5000394142190</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>15 ILS</g:price>
+    <g:price>19 ILS</g:price>
     <g:item_group_id>9568599</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83200,7 +83221,7 @@
     <g:gtin>5000394203907</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>9 ILS</g:price>
+    <g:price>15 ILS</g:price>
     <g:item_group_id>9568707</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83219,7 +83240,7 @@
     <g:gtin>5000394203884</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>15 ILS</g:price>
+    <g:price>19 ILS</g:price>
     <g:item_group_id>9568710</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83257,7 +83278,7 @@
     <g:gtin>5000394137516</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>9 ILS</g:price>
+    <g:price>15 ILS</g:price>
     <g:item_group_id>9568717</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83276,7 +83297,7 @@
     <g:gtin>5000394002272</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>15 ILS</g:price>
+    <g:price>19 ILS</g:price>
     <g:item_group_id>9568723</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83295,7 +83316,7 @@
     <g:gtin>5000394002463</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>15 ILS</g:price>
+    <g:price>19 ILS</g:price>
     <g:item_group_id>9568726</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83314,7 +83335,7 @@
     <g:gtin>5000394093812</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>25 ILS</g:price>
+    <g:price>29 ILS</g:price>
     <g:item_group_id>9568728</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83333,7 +83354,7 @@
     <g:gtin>5000394093836</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>25 ILS</g:price>
+    <g:price>29 ILS</g:price>
     <g:item_group_id>9568732</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -83549,7 +83570,7 @@
     <g:gtin>7290111748165</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>35 ILS</g:price>
+    <g:price>29 ILS</g:price>
     <g:item_group_id>9575426</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -84146,7 +84167,7 @@
     <g:gtin>846504006380</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2165 ILS</g:price>
+    <g:price>2305 ILS</g:price>
     <g:item_group_id>9576327</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -84889,7 +84910,7 @@
     <g:gtin>619659203368</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>145 ILS</g:price>
+    <g:price>119 ILS</g:price>
     <g:item_group_id>9576445</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -85213,7 +85234,7 @@
     <g:gtin>619659199524</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>665 ILS</g:price>
+    <g:price>629 ILS</g:price>
     <g:item_group_id>9576481</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -85797,7 +85818,7 @@
     <g:gtin>619659232122</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1069 ILS</g:price>
+    <g:price>1065 ILS</g:price>
     <g:item_group_id>9576689</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -85854,7 +85875,7 @@
     <g:gtin>718037864112</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>889 ILS</g:price>
+    <g:price>1069 ILS</g:price>
     <g:item_group_id>9576699</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86241,7 +86262,7 @@
     <g:gtin>6949312310541</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>119 ILS</g:price>
+    <g:price>105 ILS</g:price>
     <g:item_group_id>9576766</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86487,7 +86508,7 @@
     <g:gtin>6977726810746</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1879 ILS</g:price>
+    <g:price>1889 ILS</g:price>
     <g:item_group_id>9577731</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86506,7 +86527,7 @@
     <g:gtin>6971636401049</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>709 ILS</g:price>
+    <g:price>719 ILS</g:price>
     <g:item_group_id>9577736</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86696,7 +86717,7 @@
     <g:gtin>850041503592</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>789 ILS</g:price>
+    <g:price>775 ILS</g:price>
     <g:item_group_id>9577835</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86772,7 +86793,7 @@
     <g:gtin>7290117624760</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1079 ILS</g:price>
+    <g:price>985 ILS</g:price>
     <g:item_group_id>9577906</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86810,7 +86831,7 @@
     <g:gtin>3362934112677</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>429 ILS</g:price>
+    <g:price>489 ILS</g:price>
     <g:item_group_id>9577923</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -87532,7 +87553,7 @@
     <g:gtin>6937224131842</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2975 ILS</g:price>
+    <g:price>3249 ILS</g:price>
     <g:item_group_id>9582624</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -87570,7 +87591,7 @@
     <g:mpn>99999-956-89</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>679 ILS</g:price>
+    <g:price>799 ILS</g:price>
     <g:item_group_id>9582631</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -87602,7 +87623,7 @@
     <g:gtin>840454401325</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>315 ILS</g:price>
+    <g:price>319 ILS</g:price>
     <g:item_group_id>9582637</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -87735,7 +87756,7 @@
     <g:gtin>840006671015</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>295 ILS</g:price>
+    <g:price>439 ILS</g:price>
     <g:item_group_id>9585868</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -88006,7 +88027,7 @@
     <g:gtin>840006691327</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>575 ILS</g:price>
+    <g:price>669 ILS</g:price>
     <g:item_group_id>9585998</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -88607,7 +88628,7 @@
     <g:gtin>840454402339</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>219 ILS</g:price>
+    <g:price>269 ILS</g:price>
     <g:item_group_id>9587439</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -88645,7 +88666,7 @@
     <g:gtin>840454402353</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>219 ILS</g:price>
+    <g:price>269 ILS</g:price>
     <g:item_group_id>9587445</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -88702,7 +88723,7 @@
     <g:gtin>731855230006</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>379 ILS</g:price>
+    <g:price>535 ILS</g:price>
     <g:item_group_id>9587453</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -88721,7 +88742,7 @@
     <g:gtin>731855021048</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>345 ILS</g:price>
+    <g:price>285 ILS</g:price>
     <g:item_group_id>9587459</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -89327,7 +89348,7 @@
     <g:gtin>093573836343</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>45 ILS</g:price>
+    <g:price>19 ILS</g:price>
     <g:item_group_id>9588015</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -90742,7 +90763,7 @@
     <g:gtin>8886419379898</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>245 ILS</g:price>
+    <g:price>445 ILS</g:price>
     <g:item_group_id>9592931</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -90761,7 +90782,7 @@
     <g:gtin>8886419379522</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>175 ILS</g:price>
+    <g:price>179 ILS</g:price>
     <g:item_group_id>9592932</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -90780,7 +90801,7 @@
     <g:gtin>8887910061268</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>705 ILS</g:price>
+    <g:price>995 ILS</g:price>
     <g:item_group_id>9592933</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -90913,7 +90934,7 @@
     <g:gtin>8887910000489</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>495 ILS</g:price>
+    <g:price>645 ILS</g:price>
     <g:item_group_id>9592943</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -90932,7 +90953,7 @@
     <g:gtin>8887910000663</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>789 ILS</g:price>
+    <g:price>989 ILS</g:price>
     <g:item_group_id>9592944</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91015,7 +91036,7 @@
     <g:gtin>8887910061794</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>209 ILS</g:price>
+    <g:price>315 ILS</g:price>
     <g:item_group_id>9592979</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91034,7 +91055,7 @@
     <g:mpn>99999-958-45</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1825 ILS</g:price>
+    <g:price>2149 ILS</g:price>
     <g:item_group_id>9596535</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91066,7 +91087,7 @@
     <g:mpn>99999-958-43</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2845 ILS</g:price>
+    <g:price>3349 ILS</g:price>
     <g:item_group_id>9596538</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91075,16 +91096,22 @@
   </item>
   <item>
     <g:id>9596540</g:id>
-    <g:title>רחפן (DJI Lito X1 Fly More Combo (DJI RC 2</g:title>
-    <g:description>רחפן (DJI Lito X1 Fly More Combo (DJI RC 2</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/9596540</g:link>
+    <g:title>רחפן (dji lito x1 fly more combo (dji rc 2</g:title>
+    <g:description>משווק מורשה של היבואן הרשמי | חיישן CMOS מתקדם בגודל 1/1.3 אינץ' וצמצם רחב f/1.7 לצילומי יום ולילה מרהיבים בחדותם | משקל קל במיוחד של פחות מ-249 גרם המאפשר טיסה ללא צורך ברישיונות מיוחדים ברוב המדינות | מערכת בטיחות היקפית מתקדמת עם חיישני ראייה ו-LiDAR קדמי למניעת מכשולים אוטומטית | שידור וידאו איכותי ויציב במיוחד עם מערכת DJI O4 לטווח של עד 15 ק"מ בזמן אמת | ערכת Fly More Combo הכוללת שלט חכם DJI RC 2, שלוש סוללות, מטען ותיק נשיאה ייעודי |</g:description>
+    <g:link>https://www.brandsonsale.co.il/items/9596540-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/31256130/original/07ff32b2519599b4e58d123b18076052.jpg</g:image_link>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>2949.00 ILS</g:price>
+    <g:availability>in stock</g:availability>
+    <g:product_type>מתנות וגאדג'טים &gt; רחפנים</g:product_type>
     <g:brand>DJI</g:brand>
-    <g:mpn>6937224142701</g:mpn>
+    <g:gtin>6937224142701</g:gtin>
+    <g:condition>new</g:condition>
+    <g:adult>false</g:adult>
+    <g:price>2949 ILS</g:price>
     <g:item_group_id>9596540</g:item_group_id>
+    <g:shipping>
+        <g:country>IL</g:country>
+        <g:price>0.00 ILS</g:price>
+    </g:shipping>
   </item>
   <item>
     <g:id>9596541</g:id>
@@ -91098,7 +91125,7 @@
     <g:mpn>99999-958-41</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3735 ILS</g:price>
+    <g:price>4359 ILS</g:price>
     <g:item_group_id>9596541</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91117,7 +91144,7 @@
     <g:gtin>6937224137639</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3739 ILS</g:price>
+    <g:price>4399 ILS</g:price>
     <g:item_group_id>9596542</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91136,7 +91163,7 @@
     <g:gtin>6937224137615</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2675 ILS</g:price>
+    <g:price>3149 ILS</g:price>
     <g:item_group_id>9596545</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91155,7 +91182,7 @@
     <g:mpn>99999-955-15</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1229 ILS</g:price>
+    <g:price>1439 ILS</g:price>
     <g:item_group_id>9596548</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91174,7 +91201,7 @@
     <g:gtin>6937224131774</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1609 ILS</g:price>
+    <g:price>1895 ILS</g:price>
     <g:item_group_id>9596553</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91212,7 +91239,7 @@
     <g:mpn>99999-955-07</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3399 ILS</g:price>
+    <g:price>3989 ILS</g:price>
     <g:item_group_id>9596556</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91231,7 +91258,7 @@
     <g:mpn>99999-955-05</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>4075 ILS</g:price>
+    <g:price>4795 ILS</g:price>
     <g:item_group_id>9596557</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91269,7 +91296,7 @@
     <g:gtin>6937224110014</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>13599 ILS</g:price>
+    <g:price>15999 ILS</g:price>
     <g:item_group_id>9596560</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91288,7 +91315,7 @@
     <g:mpn>99999-952-77</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>10199 ILS</g:price>
+    <g:price>11989 ILS</g:price>
     <g:item_group_id>9596561</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91326,7 +91353,7 @@
     <g:mpn>99999-951-66</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2889 ILS</g:price>
+    <g:price>3399 ILS</g:price>
     <g:item_group_id>9596563</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -91447,7 +91474,7 @@
     <g:gtin>6941565969002</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3399 ILS</g:price>
+    <g:price>3999 ILS</g:price>
     <g:item_group_id>9596572</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -92420,7 +92447,7 @@
     <g:gtin>4897098687215</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>369 ILS</g:price>
+    <g:price>375 ILS</g:price>
     <g:item_group_id>9600172</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -92668,7 +92695,7 @@
     <g:gtin>4897098682807</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>239 ILS</g:price>
+    <g:price>229 ILS</g:price>
     <g:item_group_id>9600212</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93070,7 +93097,7 @@
     <g:gtin>4895252507805</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>329 ILS</g:price>
+    <g:price>289 ILS</g:price>
     <g:item_group_id>9600272</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93089,7 +93116,7 @@
     <g:gtin>4895252507768</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>565 ILS</g:price>
+    <g:price>545 ILS</g:price>
     <g:item_group_id>9600273</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93127,7 +93154,7 @@
     <g:gtin>4897098683897</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>299 ILS</g:price>
+    <g:price>295 ILS</g:price>
     <g:item_group_id>9600275</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93260,7 +93287,7 @@
     <g:gtin>8885020620412</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>315 ILS</g:price>
+    <g:price>279 ILS</g:price>
     <g:item_group_id>9600454</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93279,7 +93306,7 @@
     <g:gtin>1210002618595</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>499 ILS</g:price>
+    <g:price>459 ILS</g:price>
     <g:item_group_id>9600455</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93374,7 +93401,7 @@
     <g:gtin>1210002603058</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>139 ILS</g:price>
+    <g:price>109 ILS</g:price>
     <g:item_group_id>9600460</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93393,7 +93420,7 @@
     <g:gtin>8885020621204</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>199 ILS</g:price>
+    <g:price>139 ILS</g:price>
     <g:item_group_id>9600461</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93431,7 +93458,7 @@
     <g:gtin>8885020623574</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>769 ILS</g:price>
+    <g:price>715 ILS</g:price>
     <g:item_group_id>9600464</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93526,7 +93553,7 @@
     <g:gtin>8885020628241</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>509 ILS</g:price>
+    <g:price>319 ILS</g:price>
     <g:item_group_id>9600471</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93564,7 +93591,7 @@
     <g:gtin>4710469354946</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2545 ILS</g:price>
+    <g:price>2479 ILS</g:price>
     <g:item_group_id>9600475</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93678,7 +93705,7 @@
     <g:gtin>4710423775978</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>119 ILS</g:price>
+    <g:price>115 ILS</g:price>
     <g:item_group_id>9601103</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93875,7 +93902,7 @@
     <g:gtin>4719264643705</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>89 ILS</g:price>
+    <g:price>75 ILS</g:price>
     <g:item_group_id>9601118</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93894,7 +93921,7 @@
     <g:gtin>4710469342790</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>625 ILS</g:price>
+    <g:price>629 ILS</g:price>
     <g:item_group_id>9601121</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -93932,7 +93959,7 @@
     <g:gtin>4710469340468</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>419 ILS</g:price>
+    <g:price>469 ILS</g:price>
     <g:item_group_id>9601124</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -94046,7 +94073,7 @@
     <g:gtin>1210002618458</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>335 ILS</g:price>
+    <g:price>289 ILS</g:price>
     <g:item_group_id>9601133</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -94065,7 +94092,7 @@
     <g:gtin>1210002611787</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>879 ILS</g:price>
+    <g:price>845 ILS</g:price>
     <g:item_group_id>9601134</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -94103,7 +94130,7 @@
     <g:gtin>1210002611770</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>449 ILS</g:price>
+    <g:price>585 ILS</g:price>
     <g:item_group_id>9601137</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -94789,7 +94816,7 @@
     <g:gtin>6902176161278</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>909 ILS</g:price>
+    <g:price>825 ILS</g:price>
     <g:item_group_id>9601251</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -95353,7 +95380,7 @@
     <g:gtin>7290117623879</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>29 ILS</g:price>
+    <g:price>39 ILS</g:price>
     <g:item_group_id>9601507</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -95790,7 +95817,7 @@
     <g:gtin>7290123240787</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>199 ILS</g:price>
+    <g:price>169 ILS</g:price>
     <g:item_group_id>9601533</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -95999,7 +96026,7 @@
     <g:gtin>7290117628805</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>199 ILS</g:price>
+    <g:price>155 ILS</g:price>
     <g:item_group_id>9601548</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96056,7 +96083,7 @@
     <g:gtin>7290123240596</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>185 ILS</g:price>
+    <g:price>165 ILS</g:price>
     <g:item_group_id>9601553</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96075,7 +96102,7 @@
     <g:gtin>7290123240602</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>185 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>9601554</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96094,7 +96121,7 @@
     <g:gtin>7290123240770</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>169 ILS</g:price>
+    <g:price>149 ILS</g:price>
     <g:item_group_id>9601556</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96170,7 +96197,7 @@
     <g:gtin>7290117628348</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>155 ILS</g:price>
+    <g:price>135 ILS</g:price>
     <g:item_group_id>9601561</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96189,7 +96216,7 @@
     <g:gtin>7290117628355</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>159 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>9601562</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96208,7 +96235,7 @@
     <g:gtin>7290117629031</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>49 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>9601563</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96437,7 +96464,7 @@
     <g:gtin>7290118375661</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>299 ILS</g:price>
+    <g:price>379 ILS</g:price>
     <g:item_group_id>9605180</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96551,7 +96578,7 @@
     <g:gtin>7290117625507</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>25 ILS</g:price>
+    <g:price>29 ILS</g:price>
     <g:item_group_id>9605380</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96570,7 +96597,7 @@
     <g:gtin>7290123241463</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>45 ILS</g:price>
+    <g:price>3239 ILS</g:price>
     <g:item_group_id>9605381</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96798,7 +96825,7 @@
     <g:gtin>7290123240633</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>185 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>9607969</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96817,7 +96844,7 @@
     <g:gtin>7290123240640</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>185 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>9607970</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96836,7 +96863,7 @@
     <g:gtin>7290123240657</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>145 ILS</g:price>
+    <g:price>125 ILS</g:price>
     <g:item_group_id>9607971</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96855,7 +96882,7 @@
     <g:gtin>7290123240664</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>75 ILS</g:price>
+    <g:price>65 ILS</g:price>
     <g:item_group_id>9607973</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -96912,7 +96939,7 @@
     <g:gtin>7290117628508</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>95 ILS</g:price>
+    <g:price>99 ILS</g:price>
     <g:item_group_id>9607976</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -99882,7 +99909,7 @@
     <g:gtin>8279310369072</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>55 ILS</g:price>
+    <g:price>69 ILS</g:price>
     <g:item_group_id>9610497</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103276,7 +103303,7 @@
     <g:mpn>99999-958-67</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1609 ILS</g:price>
+    <g:price>1889 ILS</g:price>
     <g:item_group_id>9639243</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103295,7 +103322,7 @@
     <g:mpn>99999-600-68</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1695 ILS</g:price>
+    <g:price>1989 ILS</g:price>
     <g:item_group_id>9639245</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103455,7 +103482,7 @@
     <g:gtin>7290117628553</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>195 ILS</g:price>
+    <g:price>155 ILS</g:price>
     <g:item_group_id>9642851</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103474,7 +103501,7 @@
     <g:gtin>7290117628560</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>175 ILS</g:price>
+    <g:price>199 ILS</g:price>
     <g:item_group_id>9642854</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103645,7 +103672,7 @@
     <g:gtin>5099206103917</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>299 ILS</g:price>
+    <g:price>399 ILS</g:price>
     <g:item_group_id>9642888</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103740,7 +103767,7 @@
     <g:gtin>5099206131118</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>899 ILS</g:price>
+    <g:price>975 ILS</g:price>
     <g:item_group_id>9642895</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103906,7 +103933,7 @@
     <g:gtin>731855710010</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>99 ILS</g:price>
+    <g:price>119 ILS</g:price>
     <g:item_group_id>9642912</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -103944,7 +103971,7 @@
     <g:gtin>5099206138957</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>349 ILS</g:price>
+    <g:price>435 ILS</g:price>
     <g:item_group_id>9642916</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -104052,7 +104079,7 @@
     <g:gtin>5099206129962</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>715 ILS</g:price>
+    <g:price>639 ILS</g:price>
     <g:item_group_id>9649613</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -104237,7 +104264,7 @@
     <g:gtin>4779051840229</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>675 ILS</g:price>
+    <g:price>645 ILS</g:price>
     <g:item_group_id>9649624</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -105432,7 +105459,7 @@
     <g:gtin>840454402322</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>265 ILS</g:price>
+    <g:price>269 ILS</g:price>
     <g:item_group_id>9673210</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -105502,7 +105529,7 @@
     <g:gtin>840454402261</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>99 ILS</g:price>
+    <g:price>119 ILS</g:price>
     <g:item_group_id>9673214</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -106126,7 +106153,7 @@
     <g:mpn>99999-958-66</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2199 ILS</g:price>
+    <g:price>2189 ILS</g:price>
     <g:item_group_id>9683917</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -106316,7 +106343,7 @@
     <g:mpn>CS-887</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>329 ILS</g:price>
+    <g:price>399 ILS</g:price>
     <g:item_group_id>9686237</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -109290,7 +109317,7 @@
     <g:gtin>7290123241944</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>35 ILS</g:price>
+    <g:price>49 ILS</g:price>
     <g:item_group_id>9739565</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -109347,7 +109374,7 @@
     <g:gtin>7290123242064</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>49 ILS</g:price>
+    <g:price>99 ILS</g:price>
     <g:item_group_id>9739570</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110178,7 +110205,7 @@
     <g:gtin>619659216979</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1245 ILS</g:price>
+    <g:price>1229 ILS</g:price>
     <g:item_group_id>9772019</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110343,7 +110370,7 @@
     <g:gtin>619659187859</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>165 ILS</g:price>
+    <g:price>169 ILS</g:price>
     <g:item_group_id>9772028</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110362,7 +110389,7 @@
     <g:gtin>619659206673</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>635 ILS</g:price>
+    <g:price>699 ILS</g:price>
     <g:item_group_id>9772029</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110457,7 +110484,7 @@
     <g:gtin>619659221218</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>789 ILS</g:price>
+    <g:price>869 ILS</g:price>
     <g:item_group_id>9772036</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110476,7 +110503,7 @@
     <g:gtin>619659232283</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1629 ILS</g:price>
+    <g:price>1835 ILS</g:price>
     <g:item_group_id>9772037</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110514,7 +110541,7 @@
     <g:gtin>718037899817</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1955 ILS</g:price>
+    <g:price>1819 ILS</g:price>
     <g:item_group_id>9772039</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110851,7 +110878,7 @@
     <g:gtin>4779051841646</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>795 ILS</g:price>
+    <g:price>735 ILS</g:price>
     <g:item_group_id>9772061</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110946,7 +110973,7 @@
     <g:gtin>4779051840649</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>79 ILS</g:price>
+    <g:price>69 ILS</g:price>
     <g:item_group_id>9772069</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -110984,7 +111011,7 @@
     <g:gtin>7290117620298</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>319 ILS</g:price>
+    <g:price>285 ILS</g:price>
     <g:item_group_id>9772071</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -111510,7 +111537,7 @@
     <g:gtin>6978145870755</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>325 ILS</g:price>
+    <g:price>299 ILS</g:price>
     <g:item_group_id>9802993</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -111529,7 +111556,7 @@
     <g:gtin>6978145870342</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>909 ILS</g:price>
+    <g:price>945 ILS</g:price>
     <g:item_group_id>9802994</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -111548,7 +111575,7 @@
     <g:gtin>6978145870250</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>705 ILS</g:price>
+    <g:price>639 ILS</g:price>
     <g:item_group_id>9802995</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -111637,7 +111664,7 @@
     <g:gtin>042406791694</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1159 ILS</g:price>
+    <g:price>1129 ILS</g:price>
     <g:item_group_id>9803003</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -111694,7 +111721,7 @@
     <g:gtin>042406884990</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1209 ILS</g:price>
+    <g:price>1139 ILS</g:price>
     <g:item_group_id>9803007</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -111916,7 +111943,7 @@
     <g:gtin>619659232115</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1775 ILS</g:price>
+    <g:price>1699 ILS</g:price>
     <g:item_group_id>9803024</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -111992,7 +112019,7 @@
     <g:gtin>766907032253</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>889 ILS</g:price>
+    <g:price>789 ILS</g:price>
     <g:item_group_id>9803028</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -112201,7 +112228,7 @@
     <g:gtin>8886419333326</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>85 ILS</g:price>
+    <g:price>99 ILS</g:price>
     <g:item_group_id>9803040</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -112334,7 +112361,7 @@
     <g:gtin>840454402391</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>99 ILS</g:price>
+    <g:price>89 ILS</g:price>
     <g:item_group_id>9803051</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -112543,7 +112570,7 @@
     <g:gtin>093573866395</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>75 ILS</g:price>
+    <g:price>69 ILS</g:price>
     <g:item_group_id>9803062</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -112600,7 +112627,7 @@
     <g:gtin>093573713200</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>69 ILS</g:price>
+    <g:price>65 ILS</g:price>
     <g:item_group_id>9803065</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113094,7 +113121,7 @@
     <g:gtin>5099206129658</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>169 ILS</g:price>
+    <g:price>159 ILS</g:price>
     <g:item_group_id>9803092</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113170,7 +113197,7 @@
     <g:gtin>7290013715555</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>29 ILS</g:price>
+    <g:price>49 ILS</g:price>
     <g:item_group_id>9803096</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113341,7 +113368,7 @@
     <g:gtin>5099206113275</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>159 ILS</g:price>
+    <g:price>155 ILS</g:price>
     <g:item_group_id>9803105</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113398,7 +113425,7 @@
     <g:gtin>7290117625576</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>3075 ILS</g:price>
+    <g:price>2975 ILS</g:price>
     <g:item_group_id>9803108</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113417,7 +113444,7 @@
     <g:gtin>5099206119024</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>13745 ILS</g:price>
+    <g:price>13749 ILS</g:price>
     <g:item_group_id>9803109</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113493,7 +113520,7 @@
     <g:gtin>6951800606340</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>329 ILS</g:price>
+    <g:price>489 ILS</g:price>
     <g:item_group_id>9803115</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113588,7 +113615,7 @@
     <g:gtin>7290123243214</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>339 ILS</g:price>
+    <g:price>309 ILS</g:price>
     <g:item_group_id>9803121</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113715,7 +113742,7 @@
     <g:gtin>1210002611381</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1509 ILS</g:price>
+    <g:price>1045 ILS</g:price>
     <g:item_group_id>9803128</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113734,7 +113761,7 @@
     <g:gtin>6957939005634</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>89 ILS</g:price>
+    <g:price>75 ILS</g:price>
     <g:item_group_id>9803129</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113791,7 +113818,7 @@
     <g:gtin>1210002611800</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>719 ILS</g:price>
+    <g:price>625 ILS</g:price>
     <g:item_group_id>9803132</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113823,7 +113850,7 @@
     <g:gtin>8885020620023</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2309 ILS</g:price>
+    <g:price>2209 ILS</g:price>
     <g:item_group_id>9803134</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113880,7 +113907,7 @@
     <g:gtin>4895252500837</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>545 ILS</g:price>
+    <g:price>469 ILS</g:price>
     <g:item_group_id>9803137</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113899,7 +113926,7 @@
     <g:gtin>8885020627848</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>795 ILS</g:price>
+    <g:price>769 ILS</g:price>
     <g:item_group_id>9803138</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113918,7 +113945,7 @@
     <g:gtin>4719264641107</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>469 ILS</g:price>
+    <g:price>425 ILS</g:price>
     <g:item_group_id>9803139</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113956,7 +113983,7 @@
     <g:gtin>4710423776814</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>359 ILS</g:price>
+    <g:price>325 ILS</g:price>
     <g:item_group_id>9803141</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113975,7 +114002,7 @@
     <g:gtin>4710423770751</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>69 ILS</g:price>
+    <g:price>65 ILS</g:price>
     <g:item_group_id>9803142</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -113994,7 +114021,7 @@
     <g:gtin>4710423775459</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>259 ILS</g:price>
+    <g:price>219 ILS</g:price>
     <g:item_group_id>9803143</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114013,7 +114040,7 @@
     <g:gtin>4710423775619</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>299 ILS</g:price>
+    <g:price>265 ILS</g:price>
     <g:item_group_id>9803144</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114032,7 +114059,7 @@
     <g:gtin>4719264641381</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>105 ILS</g:price>
+    <g:price>99 ILS</g:price>
     <g:item_group_id>9803146</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114070,7 +114097,7 @@
     <g:gtin>4710469349850</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1825 ILS</g:price>
+    <g:price>1749 ILS</g:price>
     <g:item_group_id>9803149</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114140,7 +114167,7 @@
     <g:gtin>4779051843671</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>645 ILS</g:price>
+    <g:price>625 ILS</g:price>
     <g:item_group_id>9803153</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114325,7 +114352,7 @@
     <g:gtin>6958917500653</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>475 ILS</g:price>
+    <g:price>469 ILS</g:price>
     <g:item_group_id>9803164</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114401,7 +114428,7 @@
     <g:gtin>7290020114730</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>89 ILS</g:price>
+    <g:price>79 ILS</g:price>
     <g:item_group_id>9803169</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114420,7 +114447,7 @@
     <g:gtin>7290123243238</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>169 ILS</g:price>
+    <g:price>149 ILS</g:price>
     <g:item_group_id>9803170</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114458,7 +114485,7 @@
     <g:gtin>7290123243252</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>159 ILS</g:price>
+    <g:price>135 ILS</g:price>
     <g:item_group_id>9803172</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114477,7 +114504,7 @@
     <g:gtin>7290123243269</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>145 ILS</g:price>
+    <g:price>125 ILS</g:price>
     <g:item_group_id>9803173</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114515,7 +114542,7 @@
     <g:gtin>7290123243955</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>129 ILS</g:price>
+    <g:price>109 ILS</g:price>
     <g:item_group_id>9803175</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114534,7 +114561,7 @@
     <g:gtin>7290123243962</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>129 ILS</g:price>
+    <g:price>109 ILS</g:price>
     <g:item_group_id>9803176</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114553,7 +114580,7 @@
     <g:gtin>6971362040444</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1559 ILS</g:price>
+    <g:price>1535 ILS</g:price>
     <g:item_group_id>9803177</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114572,7 +114599,7 @@
     <g:gtin>6971362040642</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1575 ILS</g:price>
+    <g:price>1529 ILS</g:price>
     <g:item_group_id>9803178</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114629,7 +114656,7 @@
     <g:gtin>7290123242910</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>159 ILS</g:price>
+    <g:price>139 ILS</g:price>
     <g:item_group_id>9803181</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -114648,7 +114675,7 @@
     <g:gtin>7290123242941</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>115 ILS</g:price>
+    <g:price>95 ILS</g:price>
     <g:item_group_id>9803182</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118308,7 +118335,7 @@
     <g:gtin>6957939001681</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1529 ILS</g:price>
+    <g:price>1485 ILS</g:price>
     <g:item_group_id>9867948</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118378,7 +118405,7 @@
     <g:gtin>4719264643644</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>599 ILS</g:price>
+    <g:price>509 ILS</g:price>
     <g:item_group_id>9867987</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118397,7 +118424,7 @@
     <g:gtin>4779051840472</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1859 ILS</g:price>
+    <g:price>1829 ILS</g:price>
     <g:item_group_id>9867996</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118416,7 +118443,7 @@
     <g:gtin>4779051841905</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2779 ILS</g:price>
+    <g:price>2709 ILS</g:price>
     <g:item_group_id>9868007</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118834,7 +118861,7 @@
     <g:gtin>7290123243696</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>99 ILS</g:price>
+    <g:price>79 ILS</g:price>
     <g:item_group_id>9868183</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118853,7 +118880,7 @@
     <g:gtin>7290123243702</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>115 ILS</g:price>
+    <g:price>95 ILS</g:price>
     <g:item_group_id>9868191</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -118940,7 +118967,7 @@
     <g:gtin>196388515059</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>335 ILS</g:price>
+    <g:price>325 ILS</g:price>
     <g:item_group_id>9894293</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -119187,7 +119214,7 @@
     <g:gtin>4897098683309</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>2515 ILS</g:price>
+    <g:price>2419 ILS</g:price>
     <g:item_group_id>9894328</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -119890,7 +119917,7 @@
     <g:gtin>3362934001650</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>615 ILS</g:price>
+    <g:price>629 ILS</g:price>
     <g:item_group_id>9894399</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -120004,7 +120031,7 @@
     <g:gtin>3700802102649</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>19 ILS</g:price>
+    <g:price>29 ILS</g:price>
     <g:item_group_id>9905103</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -120250,7 +120277,7 @@
     <g:gtin>7290117626993</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>189 ILS</g:price>
+    <g:price>255 ILS</g:price>
     <g:item_group_id>9943724</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -120364,7 +120391,7 @@
     <g:gtin>7290123244297</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>595 ILS</g:price>
+    <g:price>695 ILS</g:price>
     <g:item_group_id>9943745</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -124220,7 +124247,7 @@
     <g:gtin>731855060030</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>999 ILS</g:price>
+    <g:price>139 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>

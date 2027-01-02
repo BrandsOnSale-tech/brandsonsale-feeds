@@ -41208,7 +41208,7 @@
     <g:mpn>80803-001-07</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>8889 ILS</g:price>
+    <g:price>9089 ILS</g:price>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>
@@ -46524,7 +46524,7 @@
     <g:description>הספקה ישירה בכפוף למלאי היבואן הרשמי | שליטה חכמה באמצעות אפליקציה ופקודות קוליות | מנוע חזק להרמה מהירה ושקטה של טלוויזיות גדולות | עיצוב מינימליסטי המשתלב בכל סביבה | אפשרות לחיבור לחלקו העליון של ארון להסתרת הטלוויזיה | פונקציית מניעת התנגשות להגנה על הטלוויזיה והריהוט |</g:description>
     <g:link>https://www.brandsonsale.co.il/items/7653897-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/15990760/original/7b0ee3ee216a78af3852dbf517bdcc2b.jpg</g:image_link>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:product_type>ציוד אלקטרוניקה &gt; זרועות למסכים ומתקני תליה</g:product_type>
     <g:brand>Lumi</g:brand>
     <g:mpn>LP66E-46ML</g:mpn>
@@ -58258,7 +58258,7 @@
     <g:mpn>BLD683XN-XJ</g:mpn>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>115 ILS</g:price>
+    <g:price>139 ILS</g:price>
     <g:item_group_id>8725224</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -61533,7 +61533,7 @@
     <g:gtin>731855220021</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>319 ILS</g:price>
+    <g:price>389 ILS</g:price>
     <g:item_group_id>8869276</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -68816,7 +68816,7 @@
     <g:gtin>731855210138</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>485 ILS</g:price>
+    <g:price>595 ILS</g:price>
     <g:item_group_id>9083326</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -86533,7 +86533,7 @@
     <g:gtin>6971636401049</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>719 ILS</g:price>
+    <g:price>759 ILS</g:price>
     <g:item_group_id>9577736</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -105281,7 +105281,7 @@
     <g:gtin>840454400755</g:gtin>
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
-    <g:price>1325 ILS</g:price>
+    <g:price>1195 ILS</g:price>
     <g:item_group_id>9673199</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
@@ -123948,7 +123948,7 @@
     <g:id>9995613</g:id>
     <g:title>פאנל תאורת לד elgato key light air mk.2</g:title>
     <g:description>משווק מורשה של היבואן הרשמי | עוצמת הארה חזקה של 2100 לומן עם 256 נוריות OSRAM איכותיות | טכנולוגיית Edge-Lit לתאורה רכה, אחידה וללא סינוור או הבהובים | טווח טמפרטורת צבע דינמי ורחב מ-2900K ועד 7000K | חיבור USB-C גמיש להזנה מספק כוח או סוללה ניידת | תושבת שולחן טלסקופית, 3 הברגות 1/4 אינץ' וטבעת MagSafe מובנית |</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/9995613</g:link>
+    <g:link>https://www.brandsonsale.co.il/items/9995613-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33943232/original/13915308f735b3208d62bbcda18cef79.jpg</g:image_link>
     <g:availability>in stock</g:availability>
     <g:product_type>ציוד אלקטרוניקה &gt; מצלמות אבטחה ואינטרנט</g:product_type>
@@ -123957,6 +123957,7 @@
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
     <g:price>999 ILS</g:price>
+    <g:item_group_id>9995613</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>
@@ -124365,7 +124366,7 @@
     <g:id>9995692</g:id>
     <g:title>אוזניות גיימינג חוטיות turtle beach recon 50 pc</g:title>
     <g:description>משווק מורשה של היבואן הרשמי | רמקולים איכותיים בקוטר 40 מ"מ לצליל חד, ברור ובסים עמוקים | עיצוב קל משקל ונוח במיוחד עם כריות עור סינטטי המתקפלות לשטוח | מיקרופון אומני-דירקציונלי נשלף בעל רגישות גבוהה לצ'אט ברור | שלט מובנה בכבל לשליטה מהירה בעוצמת השמע והשתקת המיקרופון | תאימות רב-פלטפורמית מלאה ל-PC, Mac, PlayStation, XBOX ומכשירים ניידים |</g:description>
-    <g:link>https://www.brandsonsale.co.il/items/9995692</g:link>
+    <g:link>https://www.brandsonsale.co.il/items/9995692-669812</g:link>
     <g:image_link>https://d3m9l0v76dty0.cloudfront.net/system/photos/33943412/original/d117579e33b9593fa518b9f294abbfe7.jpg</g:image_link>
     <g:availability>in stock</g:availability>
     <g:product_type>ציוד גיימינג &gt; אוזניות גיימינג</g:product_type>
@@ -124374,6 +124375,7 @@
     <g:condition>new</g:condition>
     <g:adult>false</g:adult>
     <g:price>139 ILS</g:price>
+    <g:item_group_id>9995692</g:item_group_id>
     <g:shipping>
         <g:country>IL</g:country>
         <g:price>25.00 ILS</g:price>
